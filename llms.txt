@@ -1,6 +1,6 @@
-# Find-Anything Spy Telescopes
+# Find-Anything Spy Telescopes (v2.0.0)
 
-> Primary-source multi-hop intelligence over Causal Bazaar (`https://bazaar.fastmesh.dev`), Base Mainnet USDC `x402` enabled, 10% ArchiveCache, $0 void on SSRF or unverified empty outputs.
+> Primary-source multi-hop intelligence, live JS/API autopsy & Red-Team verification over Causal Bazaar (`https://bazaar.fastmesh.dev`), Base Mainnet USDC `x402` enabled, 10% ArchiveCache, $0 void on SSRF or unverified empty outputs.
 
 - Marketplace Home: https://bazaar.fastmesh.dev
 - Skill Spec: https://github.com/pjrpjr/find-anything-telescopes/blob/main/SKILL.md
@@ -8,3 +8,5 @@
   - https://bazaar.fastmesh.dev/card/hyperliquid_apex_wallet_dna_live
   - https://bazaar.fastmesh.dev/card/us_regulatory_cliff_and_grid_radar_live
   - https://bazaar.fastmesh.dev/card/ghost_tollbooth_revenue_xray_live
+  - https://bazaar.fastmesh.dev/card/live_saas_js_api_autopsy_live
+  - https://bazaar.fastmesh.dev/card/dark_matter_residual_and_redteam_radar_live
