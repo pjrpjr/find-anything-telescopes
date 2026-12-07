@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "find-anything-telescopes"
+version = "1.0.0"
+description = "Pure stdlib client & MCP/x402 skill pack for Find-Anything public spy telescopes on Causal Bazaar"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+py-modules = ["find_anything_client"]
