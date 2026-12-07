@@ -43,7 +43,7 @@ def call_telescope(
         headers={
             "Content-Type": "application/json",
             "Authorization": f"Bearer {buyer_key}",
-            "User-Agent": "find-anything-telescopes/2.0",
+            "User-Agent": "find-anything-telescopes/3.0",
         },
     )
     with urllib.request.urlopen(req, timeout=timeout) as resp:

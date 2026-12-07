@@ -19,10 +19,10 @@ Five zero-credential, verified-only `x402` Base Mainnet USDC intelligence telesc
    - Modes: `apify_ghost_xray` (optional live `actor_slug`), `onchain_net_printers`, `github_t0_breakouts`, `smart_money_gaze`.
    - Endpoint: `https://bazaar.fastmesh.dev/x402/use/ghost_tollbooth_revenue_xray_live`
 4. **`live_saas_js_api_autopsy_live`** (`$0.10` / `$0.010` cached)
-   - Modes: `full_autopsy` (`url`, up to 80 public JS chunks), `routes_and_stack` (`url`), `wayback_price_history` (`url`), `cached_catalog` (`limit`, includes `unit_econ_constants` and `wayback_snapshot_count`).
+   - Modes: `full_autopsy` (`url`, up to 80 public JS chunks), `routes_and_stack` (`url`), `wayback_price_history` (`url`, exposing `price_hike_ge_25pct`, `price_hike_threshold_pct=25.0`, `price_hike_pct`, `oldest_prices_usd`, `newest_prices_usd`), `cached_catalog` (`limit`, includes `unit_econ_constants`, `wayback_snapshot_count`, and `wayback_price_hike_pct`).
    - Endpoint: `https://bazaar.fastmesh.dev/x402/use/live_saas_js_api_autopsy_live`
 5. **`dark_matter_residual_and_redteam_radar_live`** (`$0.12` / `$0.012` cached)
-   - Modes: `ieepa_clawback` (`factory_only`, `ticker`, sentence-level verified claims), `gravity_anomalies` (`limit`, cash-per-employee / 90d media silence / Idiot-Index / OmegaAlpha), `supply_chain_oem` (`ticker`, `limit`, verified US-importer OEM factory graph), `item402_blowups`, `japan_ma_undervalued` (`max_multiple`, `source`, nullable exact multiples), `pbm_industry_benchmarks` (strictly aggregated, zero PII), `redteam_verify` (`ticker` | `url`, 5-knife dual-anchor verifier), `redteam_kill_log`.
+   - Modes: `ieepa_clawback` (`factory_only`, `ticker`, sentence-level verified claims), `gravity_anomalies` (`limit`, cash-per-employee / 90d media silence / Idiot-Index / OmegaAlpha), `supply_chain_oem` (`ticker`, `limit`, verified US-importer OEM factory graph), `item402_blowups`, `japan_ma_undervalued` (`max_multiple`, `source`, nullable exact multiples), `pbm_industry_benchmarks` (strictly aggregated, zero PII), `redteam_verify` (`ticker` | `url`, 5-knife dual-anchor verifier with Vault SEC context & kill fallback), `redteam_kill_log`.
    - Endpoint: `https://bazaar.fastmesh.dev/x402/use/dark_matter_residual_and_redteam_radar_live`
 
 ## Quick Connect
