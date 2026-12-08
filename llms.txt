@@ -1,6 +1,6 @@
-# Find-Anything Spy Telescopes (v3.0.0)
+# Find-Anything Spy Telescopes (v3.1.0)
 
-> Primary-source multi-hop intelligence, 80-chunk live JS/API autopsy, OmegaAlpha gravity & OEM supply-chain tracing, and 5-knife Red-Team verification over Causal Bazaar (`https://bazaar.fastmesh.dev`), Base Mainnet USDC `x402` enabled, 10% ArchiveCache, $0 void on SSRF or unverified empty outputs.
+> Primary-source multi-hop intelligence, 80-chunk live JS + WASM binary autopsy with verified named-tier Wayback `matched_tier_diffs` & 3-tier clone blueprints, OmegaAlpha gravity, Polymarket anomalies, OEM supply-chain tracing, and 5-knife Red-Team verification over Causal Bazaar (`https://bazaar.fastmesh.dev`), Base Mainnet USDC `x402` enabled, 10% ArchiveCache, $0 void on SSRF or unverified empty outputs.
 
 - Marketplace Home: https://bazaar.fastmesh.dev
 - Skill Spec: https://github.com/pjrpjr/find-anything-telescopes/blob/main/SKILL.md
