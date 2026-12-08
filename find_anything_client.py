@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import urllib.parse
 import urllib.request
 import uuid
 from typing import Any
@@ -29,12 +30,14 @@ def call_telescope(
     timeout: float = 25.0,
 ) -> dict[str, Any]:
     """Invoke a Causal Bazaar Spy Telescope via authenticated REST API."""
-    url = f"{base_url.rstrip('/')}/api/cards/{card_id}/use"
+    url = f"{base_url.rstrip('/')}/use/{urllib.parse.quote(card_id, safe='')}"
     cap = int(max_price_micros) if max_price_micros is not None else CARD_DEFAULT_PRICES_MICROS.get(card_id, 120_000)
+    ik = idem_key or f"fat_{uuid.uuid4().hex[:16]}"
     payload = {
-        "inputs": inputs,
-        "idem_key": idem_key or f"fat_{uuid.uuid4().hex[:16]}",
+        "input": inputs,
+        "idem_key": ik,
         "max_price_micros": cap,
+        "max_cost_micros": cap,
     }
     req = urllib.request.Request(
         url,
@@ -43,6 +46,7 @@ def call_telescope(
         headers={
             "Content-Type": "application/json",
             "Authorization": f"Bearer {buyer_key}",
+            "Idempotency-Key": ik,
             "User-Agent": "find-anything-telescopes/3.0",
         },
     )
